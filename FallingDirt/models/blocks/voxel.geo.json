@@ -3,108 +3,33 @@
 	"minecraft:geometry": [{
 		"description": {"identifier": "geometry.voxel.cubev","texture_width": 16,"texture_height": 16,"visible_bounds_width": 3,"visible_bounds_height": 2.5,"visible_bounds_offset": [0, 0.75, 0]},
 		"bones": [{
-			"name": "ba","pivot": [0, 0, 0],"cubes": [
+			"name": "vfta","pivot": [0, 0, 0],"cubes": [
 				{"origin":[-8,8,-8],"size":[8,8,8],"uv":{"north":{"uv":[0,0],"uv_size":[8,8]},"east":{"uv":[8,0],"uv_size":[8,8]},"south":{"uv":[4,4],"uv_size":[8,8]},"west":{"uv":[0,0],"uv_size":[8,8]},"up":{"uv":[8,0],"uv_size":[8,8]},"down":{"uv":[8,8],"uv_size":[8,-8]}}}
 			]},{
-			"name": "bb","pivot": [0, 0, 0],"cubes": [
+			"name": "vftb","pivot": [0, 0, 0],"cubes": [
 				{"origin":[-8,8,0],"size":[8,8,8],"uv":{"north":{"uv":[0,8],"uv_size":[8,8]},"east":{"uv":[0,0],"uv_size":[8,8]},"south":{"uv":[8,0],"uv_size":[8,8]},"west":{"uv":[0,0],"uv_size":[8,8]},"up":{"uv":[8,8],"uv_size":[8,8]},"down":{"uv":[8,8],"uv_size":[8,-8]}}}
 			]},{
-			"name": "bc","pivot": [0, 0, 0],"cubes": [
+			"name": "vftc","pivot": [0, 0, 0],"cubes": [
 				{"origin":[0,8,-8],"size":[8,8,8],"uv":{"north":{"uv":[8,0],"uv_size":[8,8]},"east":{"uv":[8,8],"uv_size":[8,8]},"south":{"uv":[4,4],"uv_size":[8,8]},"west":{"uv":[0,0],"uv_size":[8,8]},"up":{"uv":[0,0],"uv_size":[8,8]},"down":{"uv":[8,8],"uv_size":[8,-8]}}}
 			]},{
-			"name": "bd","pivot": [0, 0, 0],"cubes": [
+			"name": "vftd","pivot": [0, 0, 0],"cubes": [
 				{"origin":[0,8,0],"size":[8,8,8],"uv":{"north":{"uv":[0,8],"uv_size":[8,8]},"east":{"uv":[8,8],"uv_size":[8,8]},"south":{"uv":[0,0],"uv_size":[8,8]},"west":{"uv":[8,0],"uv_size":[8,8]},"up":{"uv":[0,8],"uv_size":[8,8]},"down":{"uv":[8,8],"uv_size":[8,-8]}}}
 			]},{
-			"name": "be","pivot": [0, 0, 0],"cubes": [
+			"name": "vfba","pivot": [0, 0, 0],"cubes": [
 				{"origin":[-8,0,-8],"size":[8,8,8],"uv":{"north":{"uv":[0,8],"uv_size":[8,8]},"east":{"uv":[8,8],"uv_size":[8,8]},"south":{"uv":[4,4],"uv_size":[8,8]},"west":{"uv":[0,0],"uv_size":[8,8]},"up":{"uv":[8,8],"uv_size":[8,8]},"down":{"uv":[8,16],"uv_size":[8,-8]}}}
 			]},{
-			"name": "bf","pivot": [0, 0, 0],"cubes": [
+			"name": "vfbb","pivot": [0, 0, 0],"cubes": [
 				{"origin":[-8,0,0],"size":[8,8,8],"uv":{"north":{"uv":[0,8],"uv_size":[8,8]},"east":{"uv":[0,8],"uv_size":[8,8]},"south":{"uv":[8,8],"uv_size":[8,8]},"west":{"uv":[0,0],"uv_size":[8,8]},"up":{"uv":[8,8],"uv_size":[8,8]},"down":{"uv":[8,8],"uv_size":[8,-8]}}}
 			]},{
-			"name": "bg","pivot": [0, 0, 0],"cubes": [
+			"name": "vfbc","pivot": [0, 0, 0],"cubes": [
 				{"origin":[0,0,-8],"size":[8,8,8],"uv":{"north":{"uv":[8,8],"uv_size":[8,8]},"east":{"uv":[8,8],"uv_size":[8,8]},"south":{"uv":[4,4],"uv_size":[8,8]},"west":{"uv":[0,8],"uv_size":[8,8]},"up":{"uv":[8,8],"uv_size":[8,8]},"down":{"uv":[0,16],"uv_size":[8,-8]}}}
 			]},{
-			"name": "bh","pivot": [0, 0, 0],"cubes": [
+			"name": "vfbd","pivot": [0, 0, 0],"cubes": [
 				{"origin":[0,0,0],"size":[8,8,8],"uv":{"north":{"uv":[0,8],"uv_size":[8,8]},"east":{"uv":[8,8],"uv_size":[8,8]},"south":{"uv":[0,8],"uv_size":[8,8]},"west":{"uv":[8,8],"uv_size":[8,8]},"up":{"uv":[8,8],"uv_size":[8,8]},"down":{"uv":[0,8],"uv_size":[8,-8]}}}
 			]
 		}]
 	},{
-		"description": {"identifier": "geometry.voxel.cuber","texture_width": 32,"texture_height": 32,"visible_bounds_width": 3,"visible_bounds_height": 2.5,"visible_bounds_offset": [0, 0.75, 0]},
-		"bones": [{
-			"name": "ba","pivot": [0, 0, 0],"cubes": [
-				{"origin":[-8,0,-8],"size":[16,16,16],"uv":{"north":{"uv":[0,16],"uv_size":[16,16]},"east":{"uv":[16,16],"uv_size":[16,16]},"south":{"uv":[0,16],"uv_size":[16,16]},"west":{"uv":[16,16],"uv_size":[16,16]},"up":{"uv":[16,16],"uv_size":[-16,-16]},"down":{"uv":[32,16],"uv_size":[-16,-16]}}}
-			]},{
-			"name": "bb","pivot": [0, 0, 0],"cubes": [
-				{"origin":[-8,0,-8],"size":[16,16,16],"pivot":[0,8,0],"rotation":[0,-90,0],"uv":{"north":{"uv":[0,16],"uv_size":[16,16]},"east":{"uv":[16,16],"uv_size":[16,16]},"south":{"uv":[0,16],"uv_size":[16,16]},"west":{"uv":[16,16],"uv_size":[16,16]},"up":{"uv":[16,16],"uv_size":[-16,-16]},"down":{"uv":[32,16],"uv_size":[-16,-16]}}}
-			]},{
-			"name": "bc","pivot": [0, 0, 0],"cubes": [
-				{"origin":[-8,0,-8],"size":[16,16,16],"pivot":[0,8,0],"rotation":[0,180,0],"uv":{"north":{"uv":[0,16],"uv_size":[16,16]},"east":{"uv":[16,16],"uv_size":[16,16]},"south":{"uv":[0,16],"uv_size":[16,16]},"west":{"uv":[16,16],"uv_size":[16,16]},"up":{"uv":[16,16],"uv_size":[-16,-16]},"down":{"uv":[32,16],"uv_size":[-16,-16]}}}
-			]},{
-			"name": "bd","pivot": [0, 0, 0],"cubes": [
-				{"origin":[-8,0,-8],"size":[16,16,16],"pivot":[0,8,0],"rotation":[0,-90,0],"uv":{"north":{"uv":[0,16],"uv_size":[16,16]},"east":{"uv":[16,16],"uv_size":[16,16]},"south":{"uv":[0,16],"uv_size":[16,16]},"west":{"uv":[16,16],"uv_size":[16,16]},"up":{"uv":[16,16],"uv_size":[-16,-16]},"down":{"uv":[32,16],"uv_size":[-16,-16]}}}
-			]
-		},{
-			"name": "be","pivot": [0, 0, 0],"cubes": [
-				{"origin":[-8,0,-8],"size":[16,16,16],"pivot":[0,8,0],"rotation":[180,0,0],"uv":{"north":{"uv":[0,16],"uv_size":[16,16]},"east":{"uv":[16,16],"uv_size":[16,16]},"south":{"uv":[0,16],"uv_size":[16,16]},"west":{"uv":[16,16],"uv_size":[16,16]},"up":{"uv":[16,16],"uv_size":[-16,-16]},"down":{"uv":[32,16],"uv_size":[-16,-16]}}}
-			]},{
-			"name": "bf","pivot": [0, 0, 0],"cubes": [
-				{"origin":[-8,0,-8],"size":[16,16,16],"pivot":[0,8,0],"rotation":[0,-90,0],"uv":{"north":{"uv":[0,16],"uv_size":[16,16]},"east":{"uv":[16,16],"uv_size":[16,16]},"south":{"uv":[0,16],"uv_size":[16,16]},"west":{"uv":[16,16],"uv_size":[16,16]},"up":{"uv":[16,16],"uv_size":[-16,-16]},"down":{"uv":[32,16],"uv_size":[-16,-16]}}}
-			]},{
-			"name": "bg","pivot": [0, 0, 0],"cubes": [
-				{"origin":[-8,0,-8],"size":[16,16,16],"pivot":[0,8,0],"rotation":[0,180,0],"uv":{"north":{"uv":[0,16],"uv_size":[16,16]},"east":{"uv":[16,16],"uv_size":[16,16]},"south":{"uv":[0,16],"uv_size":[16,16]},"west":{"uv":[16,16],"uv_size":[16,16]},"up":{"uv":[16,16],"uv_size":[-16,-16]},"down":{"uv":[32,16],"uv_size":[-16,-16]}}}
-			]},{
-			"name": "bh","pivot": [0, 0, 0],"cubes": [
-				{"origin":[-8,0,-8],"size":[16,16,16],"pivot":[0,8,0],"rotation":[0,90,0],"uv":{"north":{"uv":[0,16],"uv_size":[16,16]},"east":{"uv":[16,16],"uv_size":[16,16]},"south":{"uv":[0,16],"uv_size":[16,16]},"west":{"uv":[16,16],"uv_size":[16,16]},"up":{"uv":[16,16],"uv_size":[-16,-16]},"down":{"uv":[32,16],"uv_size":[-16,-16]}}}
-			]
-		}]
-	},{
-		"description": {"identifier": "geometry.voxel.layered","texture_width": 32,"texture_height": 32,"visible_bounds_width": 3,"visible_bounds_height": 2.5,"visible_bounds_offset": [0, 0.75, 0]},
-		"bones": [{
-			"name": "ba","pivot": [0, 0, 0],"cubes": [
-				{"origin":[-8,0,-8],"size":[16,4,16],"uv":{"north":{"uv":[0,12],"uv_size":[16,4]},"east":{"uv":[0,12],"uv_size":[16,4]},"south":{"uv":[0,12],"uv_size":[16,4]},"west":{"uv":[0,12],"uv_size":[16,4]},"up":{"uv":[16,16],"uv_size":[16,16]},"down":{"uv":[16,16],"uv_size":[16,-16]}}}
-			]},{
-			"name": "bb","pivot": [0, 0, 0],"cubes": [
-				{"origin":[-8,4,-8],"size":[16,4,16],"uv":{"north":{"uv":[0,8],"uv_size":[16,4]},"east":{"uv":[0,8],"uv_size":[16,4]},"south":{"uv":[0,8],"uv_size":[16,4]},"west":{"uv":[0,8],"uv_size":[16,4]},"up":{"uv":[0,16],"uv_size":[16,16]},"down":{"uv":[16,32],"uv_size":[16,-16]}}}
-			]},{
-			"name": "bc","pivot": [0, 0, 0],"cubes": [
-				{"origin":[-8,8,-8],"size":[16,4,16],"uv":{"north":{"uv":[0,4],"uv_size":[16,4]},"east":{"uv":[0,4],"uv_size":[16,4]},"south":{"uv":[0,4],"uv_size":[16,4]},"west":{"uv":[0,4],"uv_size":[16,4]},"up":{"uv":[16,16],"uv_size":[16,16]},"down":{"uv":[0,32],"uv_size":[16,-16]}}}
-			]},{
-			"name": "bd","pivot": [0, 0, 0],"cubes": [
-				{"origin":[-8,12,-8],"size":[16,4,16],"uv":{"north":{"uv":[0,0],"uv_size":[16,4]},"east":{"uv":[0,0],"uv_size":[16,4]},"south":{"uv":[0,0],"uv_size":[16,4]},"west":{"uv":[0,0],"uv_size":[16,4]},"up":{"uv":[16,0],"uv_size":[16,16]},"down":{"uv":[16,32],"uv_size":[16,-16]}}}
-			]
-		}]
-	},{
-		"description": {"identifier": "geometry.voxel.layered_half","texture_width": 16,"texture_height": 16,"visible_bounds_width": 3,"visible_bounds_height": 2.5,"visible_bounds_offset": [0, 0.75, 0]},
-		"bones": [{
-			"name": "ba","pivot": [0, 0, 0],"cubes": [
-				{"origin":[-8,0,-8],"size":[16,8,16],"uv":{"north":{"uv":[0,20],"uv_size":[40,20]},"east":{"uv":[0,20],"uv_size":[40,20]},"south":{"uv":[0,20],"uv_size":[40,20]},"west":{"uv":[0,20],"uv_size":[40,20]},"up":{"uv":[0,0],"uv_size":[40,40]},"down":{"uv":[0,40],"uv_size":[40,-40]}}}
-			]},{
-			"name": "bb","pivot": [0, 0, 0],"cubes": [
-				{"origin":[-8,8,-8],"size":[16,8,16],"uv":{"north":{"uv":[0,0],"uv_size":[40,20]},"east":{"uv":[0,0],"uv_size":[40,20]},"south":{"uv":[0,0],"uv_size":[40,20]},"west":{"uv":[0,0],"uv_size":[40,20]},"up":{"uv":[0,0],"uv_size":[40,40]},"down":{"uv":[0,40],"uv_size":[40,-40]}}}
-			]
-		}]
-	},
-	
-	{
-		"description": {"identifier": "geometry.voxel.columnar","texture_width": 16,"texture_height": 16,"visible_bounds_width": 3,"visible_bounds_height": 2.5,"visible_bounds_offset": [0, 0.75, 0]},
-		"bones": [{
-			"name": "ba","pivot": [0, 0, 0],"cubes": [
-				{"origin":[-9,2,-7],"size":[9,16,8],"uv":{"north":{"uv":[8,0],"uv_size":[8,16]},"east":{"uv":[8,0],"uv_size":[8,16]},"south":{"uv":[8,0],"uv_size":[8,16]},"west":{"uv":[8,0],"uv_size":[8,16]},"up":{"uv":[8,8],"uv_size":[-8,-8]},"down":{"uv":[8,16],"uv_size":[-8,-8]}}}
-			]},{
-			"name": "bb","pivot": [0, 0, 0],"cubes": [
-				{"origin":[-9,1,-7],"size":[9,16,8],"pivot":[0,-1,0],"rotation":[0,90,0],"uv":{"north":{"uv":[8,0],"uv_size":[8,16]},"east":{"uv":[8,0],"uv_size":[8,16]},"south":{"uv":[8,0],"uv_size":[8,16]},"west":{"uv":[8,0],"uv_size":[8,16]},"up":{"uv":[8,8],"uv_size":[-8,-8]},"down":{"uv":[8,16],"uv_size":[-8,-8]}}}
-			]},{
-			"name": "bc","pivot": [0, 0, 0],"cubes": [
-				{"origin":[-9,0,-7],"size":[9,16,9],"pivot":[0,-2,0],"rotation":[0,180,0],"uv":{"north":{"uv":[8,0],"uv_size":[8,16]},"east":{"uv":[8,0],"uv_size":[8,16]},"south":{"uv":[8,0],"uv_size":[8,16]},"west":{"uv":[8,0],"uv_size":[8,16]},"up":{"uv":[8,8],"uv_size":[-8,-8]},"down":{"uv":[8,16],"uv_size":[-8,-8]}}}
-			]},{
-			"name": "bd","pivot": [0, 0, 0],"cubes": [
-				{"origin":[-9,-1,-7],"size":[9,16,8],"pivot":[0,-3,0],"rotation":[0,-90,0],"uv":{"north":{"uv":[8,0],"uv_size":[8,16]},"east":{"uv":[8,0],"uv_size":[8,16]},"south":{"uv":[8,0],"uv_size":[8,16]},"west":{"uv":[8,0],"uv_size":[8,16]},"up":{"uv":[8,8],"uv_size":[-8,-8]},"down":{"uv":[8,16],"uv_size":[-8,-8]}}}
-			]
-		}]
-	},	
-	
-	{
-		"description": {"identifier": "geometry.voxel_res.small","texture_width": 16,"texture_height": 16,"visible_bounds_width": 3,"visible_bounds_height": 2.5,"visible_bounds_offset": [0, 0.75, 0]},
+		"description": {"identifier": "geometry.voxel_resource.small","texture_width": 16,"texture_height": 16,"visible_bounds_width": 3,"visible_bounds_height": 2.5,"visible_bounds_offset": [0, 0.75, 0]},
 		"bones": [{
 			"name": "vfta","pivot": [0, 0, 0],"cubes": [
 				{"origin":[-8,8,-8],"size":[8,8,8],"uv":{"north":{"uv":[0,0],"uv_size":[8,8]},"east":{"uv":[8,0],"uv_size":[8,8]},"south":{"uv":[4,4],"uv_size":[8,8]},"west":{"uv":[0,0],"uv_size":[8,8]},"up":{"uv":[8,0],"uv_size":[8,8]},"down":{"uv":[8,8],"uv_size":[8,-8]}}}
@@ -136,7 +61,7 @@
 			]
 		}]
 	},{
-		"description": {"identifier": "geometry.voxel_res.medium","texture_width": 16,"texture_height": 16,"visible_bounds_width": 3,"visible_bounds_height": 2.5,"visible_bounds_offset": [0, 0.75, 0]},
+		"description": {"identifier": "geometry.voxel_resource.medium","texture_width": 16,"texture_height": 16,"visible_bounds_width": 3,"visible_bounds_height": 2.5,"visible_bounds_offset": [0, 0.75, 0]},
 		"bones": [{
 			"name": "vfta","pivot": [0, 0, 0],"cubes": [
 				{"origin":[-8,8,-8],"size":[8,8,8],"uv":{"north":{"uv":[0,0],"uv_size":[8,8]},"east":{"uv":[8,0],"uv_size":[8,8]},"south":{"uv":[4,4],"uv_size":[8,8]},"west":{"uv":[0,0],"uv_size":[8,8]},"up":{"uv":[8,0],"uv_size":[8,8]},"down":{"uv":[8,8],"uv_size":[8,-8]}}}
@@ -168,7 +93,7 @@
 			]
 		}]
 	},{
-		"description": {"identifier": "geometry.voxel_res.large","texture_width": 16,"texture_height": 16,"visible_bounds_width": 3,"visible_bounds_height": 2.5,"visible_bounds_offset": [0, 0.75, 0]},
+		"description": {"identifier": "geometry.voxel_resource.large","texture_width": 16,"texture_height": 16,"visible_bounds_width": 3,"visible_bounds_height": 2.5,"visible_bounds_offset": [0, 0.75, 0]},
 		"bones": [{
 			"name": "vfta","pivot": [0, 0, 0],"cubes": [
 				{"origin":[-8,8,-8],"size":[8,8,8],"uv":{"north":{"uv":[0,0],"uv_size":[8,8]},"east":{"uv":[8,0],"uv_size":[8,8]},"south":{"uv":[4,4],"uv_size":[8,8]},"west":{"uv":[0,0],"uv_size":[8,8]},"up":{"uv":[8,0],"uv_size":[8,8]},"down":{"uv":[8,8],"uv_size":[8,-8]}}}
