@@ -1,6 +1,4 @@
-
 import subprocess
-import sys
 from pathlib import Path
 from datetime import datetime
 
@@ -9,9 +7,7 @@ from datetime import datetime
 # =====================================
 
 GITHUB_REPO="https://github.com/zubludok/minecraft_pmmp_5_44_3_fallingdirt.git"
-
 BRANCH="main"
-
 COMMIT_PREFIX="Auto update"
 
 # =====================================
@@ -25,11 +21,13 @@ def git(*args):
         ["git",*args],
         cwd=FOLDER,
         capture_output=True,
-        text=True
+        text=True,
+        encoding="utf-8",
+        errors="replace"
     )
 
     if result.returncode!=0:
-        raise RuntimeError(result.stderr.strip())
+        raise RuntimeError(result.stderr.strip() or result.stdout.strip())
 
     return result.stdout.strip()
 
@@ -38,11 +36,11 @@ def main():
     print("=== GitHub Auto Push ===")
     print(f"Папка: {FOLDER}")
 
-    # Проверяем наличие Git
+    # Проверяем Git
     try:
         git("--version")
     except Exception:
-        print("ОШИБКА: Git не установлен!")
+        print("ОШИБКА: Git не найден в PATH!")
         return
 
     # Инициализация репозитория
@@ -53,7 +51,7 @@ def main():
     # Устанавливаем ветку
     git("branch","-M",BRANCH)
 
-    # Настраиваем адрес репозитория
+    # Настраиваем репозиторий
     remotes=git("remote")
 
     if "origin" in remotes.splitlines():
@@ -61,13 +59,11 @@ def main():
     else:
         git("remote","add","origin",GITHUB_REPO)
 
-    # Добавляем файлы
+    # Добавляем все локальные изменения
     print("Добавление файлов...")
     git("add","-A")
 
     # Проверяем изменения
-    changes=git("diff","--cached","--quiet") if False else None
-
     result=subprocess.run(
         ["git","diff","--cached","--quiet"],
         cwd=FOLDER
@@ -75,20 +71,26 @@ def main():
 
     if result.returncode==0:
         print("Новых изменений нет.")
-
-    else:
+    elif result.returncode==1:
         # Создаём коммит
         commit_time=datetime.now().strftime("%Y-%m-%d %H:%M:%S")
         message=f"{COMMIT_PREFIX} {commit_time}"
 
         print("Создание коммита...")
         git("commit","-m",message)
+    else:
+        raise RuntimeError("Не удалось проверить локальные изменения.")
 
-    # Отправляем на GitHub
-    print("Отправка на GitHub...")
-    git("push","-u","origin",BRANCH)
+    # Получаем актуальную информацию о GitHub
+    print("Подготовка отправки...")
+    git("fetch","origin")
 
-    print("\nУСПЕШНО! Репозиторий обновлён.")
+    # Принудительно заменяем удалённую ветку локальной
+    print("Принудительная отправка на GitHub...")
+    git("push","--force","-u","origin",BRANCH)
+
+    print("\nУСПЕШНО! GitHub обновлён локальной версией.")
+    print("Удалённая ветка:",BRANCH)
 
 
 if __name__=="__main__":
