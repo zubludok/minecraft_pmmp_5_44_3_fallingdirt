@@ -42,19 +42,19 @@ def compact_dump(obj: Any) -> str:
 def transform(node: Any, *, counter: list[int]) -> Any:
     """
     Рекурсивно обходит дерево JSON.
-    Если встречает dict с ключом "origin" — заменяет его на специальный
-    маркер-строку, которая потом будет вставлена как есть (без отступов).
-
-    Возвращает новое дерево, где такие объекты заменены на RawJson.
+    Объекты с ключами "origin" или "texture_meshes"
+    сериализуются в одну строку.
     """
     if isinstance(node, dict):
-        if "origin" in node:
-            # Нашли целевой объект — сериализуем компактно и помечаем как raw
+        if "origin" in node or "texture_meshes" in node:
             counter[0] += 1
             return RawJson(compact_dump(node))
+
         return {k: transform(v, counter=counter) for k, v in node.items()}
+
     if isinstance(node, list):
         return [transform(v, counter=counter) for v in node]
+
     return node
 
 
