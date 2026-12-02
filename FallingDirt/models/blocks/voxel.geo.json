@@ -170,10 +170,26 @@
 			]
 		}]
 	},{
-		"description": {"identifier": "geometry.voxel_res.large","texture_width": 16,"texture_height": 16,"visible_bounds_width": 3,"visible_bounds_height": 2.5,"visible_bounds_offset": [0, 0.75, 0]},
-		"bones": [{
-			"name": "main","pivot": [0, 0, 0],"cubes": [
-				{"origin":[-8,0,-8],"size":[16,16,16],"uv":{"north":{"uv":[0,0],"uv_size":[16,16]},"east":{"uv":[0,0],"uv_size":[16,16]},"south":{"uv":[0,0],"uv_size":[16,16]},"west":{"uv":[0,0],"uv_size":[16,16]},"up":{"uv":[16,16],"uv_size":[-16,-16]},"down":{"uv":[16,16],"uv_size":[-16,-16]}}}
-			]}]
-	}]
+      "description":{
+        "identifier":"geometry.voxel_res.large",
+        "texture_width":16,
+        "texture_height":16
+      },
+      "bones":[
+        {
+          "name":"root",
+          "pivot":[8,8,8],
+          "texture_meshes":[
+            {
+              "texture":"ferrum",
+              "position":[0,0,0],
+              "local_pivot":[8,8,8],
+              "rotation":[0,0,0],
+              "scale":[1,1,1],
+              "use_pixel_depth":false
+            }
+          ]
+        }
+      ]
+    }]
 }

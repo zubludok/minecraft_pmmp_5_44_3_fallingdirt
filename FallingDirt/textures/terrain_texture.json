@@ -90,6 +90,7 @@
 		"pluginfd:tree_oak_hollow_str":	{"textures": "textures/blocks/oak_hollow_str"},
 		
 		"pluginfd:res_ferrum":		{"textures": "textures/blocks/ferrum"},
+		"ferrum":		{"textures": "textures/blocks/ferrum"},
 		"pluginfd:res_cuprum":		{"textures": "textures/blocks/cuprum"},
 		"pluginfd:res_gold":		{"textures": "textures/blocks/gold"},
 		"pluginfd:res_pyrite":		{"textures": "textures/blocks/pyrite"},
