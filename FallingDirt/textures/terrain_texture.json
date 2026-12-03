@@ -89,11 +89,21 @@
 		"pluginfd:tree_oak_hollow":		{"textures": "textures/blocks/oak_hollow"},
 		"pluginfd:tree_oak_hollow_str":	{"textures": "textures/blocks/oak_hollow_str"},
 		
-		"pluginfd:res_ferrum":		{"textures": "textures/blocks/ferrum"},
-		"ferrum":		{"textures": "textures/blocks/ferrum"},
 		"pluginfd:res_cuprum":		{"textures": "textures/blocks/cuprum"},
 		"pluginfd:res_gold":		{"textures": "textures/blocks/gold"},
+		"pluginfd:res_silver":		{"textures": "textures/blocks/silver"},
+		"pluginfd:res_tin":			{"textures": "textures/blocks/tin"},
+		"pluginfd:res_lead":		{"textures": "textures/blocks/lead"},
+		"pluginfd:res_ferrum":		{"textures": "textures/blocks/ferrum"},
+		"pluginfd:res_zinc":		{"textures": "textures/blocks/zinc"},
 		"pluginfd:res_pyrite":		{"textures": "textures/blocks/pyrite"},
+		"pluginfd:res_nickel":		{"textures": "textures/blocks/nickel"},
+		"pluginfd:res_chrome":		{"textures": "textures/blocks/chrome"},
+		"pluginfd:res_manganese":	{"textures": "textures/blocks/manganese"},
+		"pluginfd:res_tungsten":	{"textures": "textures/blocks/tungsten"},
+		"pluginfd:res_aluminum":	{"textures": "textures/blocks/aluminum"},
+		"pluginfd:res_cobalt":		{"textures": "textures/blocks/cobalt"},
+		"pluginfd:res_mercury":		{"textures": "textures/blocks/mercury"},
 		
 		"pluginfd:coal_l":	{"textures": "textures/blocks/coal_l"}
 	
