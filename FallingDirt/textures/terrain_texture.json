@@ -6,9 +6,9 @@
 		"pluginfd:grass":		{"textures": "textures/blocks/grass_top"},
 		"pluginfd:stone":		{"textures": "textures/blocks/stone"},
 		"pluginfd:dirt":		{"textures": "textures/blocks/dirt"},
-		"pluginfd:sand_white":	{"textures": "textures/blocks/sand_white"},
-		"pluginfd:sand_beige":	{"textures": "textures/blocks/sand"},
-		"pluginfd:sand_orange": {"textures": "textures/blocks/red_sand"},
+		"pluginfd:sand_w":		{"textures": "textures/blocks/sand_white"},
+		"pluginfd:sand_b":		{"textures": "textures/blocks/sand"},
+		"pluginfd:sand_o": 		{"textures": "textures/blocks/red_sand"},
 		
 		"pluginfd:clay_a": 		{"textures": "textures/blocks/clay_a"},
 		"pluginfd:clay_b": 		{"textures": "textures/blocks/clay_b"},
@@ -80,6 +80,11 @@
 		"pluginfd:quartzites_d":		{"textures": "textures/blocks/quartzites_d"},
 		"pluginfd:quartzites_e":		{"textures": "textures/blocks/quartzites_e"},
 		"pluginfd:quartzites_f":		{"textures": "textures/blocks/quartzites_f"},
+		"pluginfd:quartzites_g":		{"textures": "textures/blocks/quartzites_g"},
+		"pluginfd:quartzites_h":		{"textures": "textures/blocks/quartzites_h"},
+		"pluginfd:quartzites_i":		{"textures": "textures/blocks/quartzites_i"},
+		"pluginfd:quartzites_j":		{"textures": "textures/blocks/quartzites_j"},
+		"pluginfd:quartzites_k":		{"textures": "textures/blocks/quartzites_k"},
 		
 		"pluginfd:shales_a": 	{"textures": "textures/blocks/shales_a"},
 		"pluginfd:shales_b": 	{"textures": "textures/blocks/shales_b"},
@@ -93,28 +98,31 @@
 		"pluginfd:tuff_d": 		{"textures": "textures/blocks/tuff_d"},
 		"pluginfd:tuff_e": 		{"textures": "textures/blocks/tuff_e"},
 		
-		"pluginfd:tree_oak":			{"textures": "textures/blocks/oak_log"},
-		"pluginfd:tree_oak_str":		{"textures": "textures/blocks/oak_log_str"},
-		"pluginfd:tree_oak_hollow":		{"textures": "textures/blocks/oak_hollow"},
-		"pluginfd:tree_oak_hollow_str":	{"textures": "textures/blocks/oak_hollow_str"},
+		"pluginfd:gabbro_a": 	{"textures": "textures/blocks/gabbro_a"},
+		"pluginfd:gabbro_b": 	{"textures": "textures/blocks/gabbro_b"},
+		"pluginfd:gabbro_c": 	{"textures": "textures/blocks/gabbro_c"},
 		
 		"pluginfd:cuprum":		{"textures": "textures/blocks/cuprum"},
-		"pluginfd:gold":		{"textures": "textures/blocks/gold"},
+		"pluginfd:aurum":		{"textures": "textures/blocks/aurum"},
 		"pluginfd:silver":		{"textures": "textures/blocks/silver"},
-		"pluginfd:tin":			{"textures": "textures/blocks/tin"},
-		"pluginfd:lead":		{"textures": "textures/blocks/lead"},
+		"pluginfd:stannum":		{"textures": "textures/blocks/stannum"},
+		"pluginfd:plumbum":		{"textures": "textures/blocks/plumbum"},
 		"pluginfd:ferrum":		{"textures": "textures/blocks/ferrum"},
 		"pluginfd:zinc":		{"textures": "textures/blocks/zinc"},
-		"pluginfd:pyrite":		{"textures": "textures/blocks/pyrite"},
 		"pluginfd:nickel":		{"textures": "textures/blocks/nickel"},
 		"pluginfd:chrome":		{"textures": "textures/blocks/chrome"},
 		"pluginfd:manganese":	{"textures": "textures/blocks/manganese"},
-		"pluginfd:tungsten":	{"textures": "textures/blocks/tungsten"},
+		"pluginfd:wolframium":	{"textures": "textures/blocks/wolframium"},
 		"pluginfd:aluminum":	{"textures": "textures/blocks/aluminum"},
 		"pluginfd:cobalt":		{"textures": "textures/blocks/cobalt"},
 		"pluginfd:mercury":		{"textures": "textures/blocks/mercury"},
 		
-		"pluginfd:coal_l":	{"textures": "textures/blocks/coal_l"}
+		"pluginfd:coal_l":	{"textures": "textures/blocks/coal_l"},
+		
+		"pluginfd:tree_oak":			{"textures": "textures/blocks/oak_log"},
+		"pluginfd:tree_oak_str":		{"textures": "textures/blocks/oak_log_str"},
+		"pluginfd:tree_oak_hollow":		{"textures": "textures/blocks/oak_hollow"},
+		"pluginfd:tree_oak_hollow_str":	{"textures": "textures/blocks/oak_hollow_str"}
 	
 	}
 }
