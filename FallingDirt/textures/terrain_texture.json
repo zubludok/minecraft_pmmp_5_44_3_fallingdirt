@@ -6,7 +6,7 @@
 		"pluginfd:grass":		{"textures": "textures/blocks/grass_top"},
 		"pluginfd:stone":		{"textures": "textures/blocks/stone"},
 		"pluginfd:dirt":		{"textures": "textures/blocks/dirt"},
-		"pluginfd:sand_w":		{"textures": "textures/blocks/sand_white"},
+		"pluginfd:sand_w":		{"textures": "textures/blocks/sand_w"},
 		"pluginfd:sand_b":		{"textures": "textures/blocks/sand"},
 		"pluginfd:sand_o": 		{"textures": "textures/blocks/red_sand"},
 		
