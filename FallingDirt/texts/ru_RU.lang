@@ -62,6 +62,12 @@ tile.pluginfd:granit_h.name=Гранит
 tile.pluginfd:granit_i.name=Гранит
 tile.pluginfd:granit_j.name=Гранит
 tile.pluginfd:granit_k.name=Гранит
+tile.pluginfd:gneiss_a.name=Гнейс
+tile.pluginfd:gneiss_b.name=Гнейс
+tile.pluginfd:gneiss_c.name=Гнейс
+tile.pluginfd:gneiss_d.name=Гнейс
+tile.pluginfd:gneiss_e.name=Гнейс
+tile.pluginfd:gneiss_f.name=Гнейс
 tile.pluginfd:tuff_a.name=Туфф
 tile.pluginfd:tuff_b.name=Туфф
 tile.pluginfd:tuff_c.name=Туфф
@@ -102,7 +108,9 @@ tile.pluginfd:vox_shales_b_lay.name=Сланец
 tile.pluginfd:vox_shales_c_lay.name=Сланец
 tile.pluginfd:vox_shales_d_lay.name=Сланец
 tile.pluginfd:vox_shales_e_lay.name=Сланец
+
 tile.pluginfd:vox_coal_l_lay.name=Каменный уголь
+
 tile.pluginfd:cuprum.name=Медь
 tile.pluginfd:aurum.name=Золото
 tile.pluginfd:silver.name=Серебро
@@ -117,6 +125,16 @@ tile.pluginfd:tungsten.name=Вольфрам
 tile.pluginfd:aluminum.name=Алюминий
 tile.pluginfd:cobalt.name=Кобальт
 tile.pluginfd:mercury.name=Ртуть
+
+tile.pluginfd:onyx.name=Оникс
+tile.pluginfd:jasper.name=Яшма
+tile.pluginfd:obsidian.name=Обсидиан
+tile.pluginfd:malachit.name=Малахит
+tile.pluginfd:lazurite.name=Лазурит
+tile.pluginfd:turquoise.name=Бирюза
+tile.pluginfd:sulfur.name=Сера
+tile.pluginfd:jade.name=Нефрит
+
 tile.pluginfd:res_granit_d_cuprum_mi.name=Медь
 tile.pluginfd:res_granit_f_cuprum_mi.name=Медь
 tile.pluginfd:res_granit_g_cuprum_mi.name=Медь
@@ -331,6 +349,7 @@ tile.pluginfd:res_plumbum_zinc_mi.name=Свинец
 tile.pluginfd:res_zinc_plumbum_mi.name=Цинк
 tile.pluginfd:res_zinc_silver_mn.name=Цинк
 tile.pluginfd:res_zinc_silver_mi.name=Цинк
+
 itemGroup.name.pluginfd.rock.granit=Гранит
 itemGroup.name.pluginfd.rock.basalt=Базальт
 itemGroup.name.pluginfd.rock.andesite=Андезит
