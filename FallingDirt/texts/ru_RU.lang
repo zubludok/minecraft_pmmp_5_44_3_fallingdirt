@@ -109,6 +109,7 @@ tile.pluginfd:vox_shales_c_lay.name=Сланец
 tile.pluginfd:vox_shales_d_lay.name=Сланец
 tile.pluginfd:vox_shales_e_lay.name=Сланец
 
+tile.pluginfd:vox_coal_g_lay.name=Серый уголь
 tile.pluginfd:vox_coal_l_lay.name=Каменный уголь
 
 tile.pluginfd:cuprum.name=Медь

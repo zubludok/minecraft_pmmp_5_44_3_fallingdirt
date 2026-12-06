@@ -152,6 +152,7 @@
 		"pluginfd:jade":			{"textures": "textures/blocks/jade"},
 		
 		"pluginfd:coal_l":	{"textures": "textures/blocks/coal_l"},
+		"pluginfd:coal_g":	{"textures": "textures/blocks/coal_g"},
 		
 		"pluginfd:tree_oak":			{"textures": "textures/blocks/oak_log"},
 		"pluginfd:tree_oak_str":		{"textures": "textures/blocks/oak_log_str"},
