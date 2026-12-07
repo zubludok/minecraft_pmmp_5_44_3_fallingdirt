@@ -158,9 +158,11 @@
 		"pluginfd:tree_oak":			{"textures": "textures/blocks/oak_log"},
 		"pluginfd:tree_oak_str":		{"textures": "textures/blocks/oak_log_str"},
 		"pluginfd:tree_oak_hollow":		{"textures": "textures/blocks/oak_hollow"},
-		"pluginfd:tree_oak_hollow_str":	{"textures": "textures/blocks/oak_hollow_str"}
+		"pluginfd:tree_oak_hollow_str":	{"textures": "textures/blocks/oak_hollow_str"},
 		
-		"pluginfd:puddle":	{"textures": "textures/blocks/puddle"}
+		"pluginfd:puddle":	{"textures": "textures/blocks/puddle"},
+		
+		"pluginfd:fvoid":	{"textures": "textures/blocks/fvoid"}
 	
 	}
 }

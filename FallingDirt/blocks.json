@@ -40,5 +40,6 @@
 	"pluginfd:vox_shales_b_lay": 		{"sound": "sand"},
 	"pluginfd:vox_shales_c_lay": 		{"sound": "sand"},
 	"pluginfd:vox_shales_d_lay": 		{"sound": "sand"},
-	"pluginfd:vox_shales_e_lay": 		{"sound": "sand"}
+	"pluginfd:vox_shales_e_lay": 		{"sound": "sand"},
+	"pluginfd:puddle": 					{"sound": "splash"}
 }

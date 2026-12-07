@@ -354,6 +354,8 @@ tile.pluginfd:res_zinc_plumbum_mi.name=Цинк
 tile.pluginfd:res_zinc_silver_mn.name=Цинк
 tile.pluginfd:res_zinc_silver_mi.name=Цинк
 
+tile.pluginfd:puddle.name=Лужа
+
 itemGroup.name.pluginfd.rock.granit.name=Гранит
 itemGroup.name.pluginfd.rock.basalt.name=Базальт
 itemGroup.name.pluginfd.rock.andesite.name=Андезит
@@ -382,6 +384,5 @@ itemGroup.name.pluginfd.resource.aluminum.name=Алюминий
 itemGroup.name.pluginfd.resource.cobalt.name=Кобальт
 itemGroup.name.pluginfd.resource.mercury.name=Ртуть
 
-itemGroup.name.pluginfd:puddle.name=Лужа
 
 item.pluginfd:social_button.name=Отношения
