@@ -17,8 +17,8 @@
 		"pluginfd:clay_e": 		{"textures": "textures/blocks/clay_e"},
 		"pluginfd:clay_f": 		{"textures": "textures/blocks/clay_f"},
 		"pluginfd:clay_g": 		{"textures": "textures/blocks/clay_g"},
-		"pluginfd:clay_h": 		{"textures": "textures/blocks/clay_g"},
-		"pluginfd:clay_i": 		{"textures": "textures/blocks/clay_g"},
+		"pluginfd:clay_h": 		{"textures": "textures/blocks/clay_h"},
+		"pluginfd:clay_i": 		{"textures": "textures/blocks/clay_i"},
 		
 		"pluginfd:gravel": 		{"textures": "textures/blocks/gravel"},
 		
@@ -92,6 +92,7 @@
 		"pluginfd:quartzites_i":		{"textures": "textures/blocks/quartzites_i"},
 		"pluginfd:quartzites_j":		{"textures": "textures/blocks/quartzites_j"},
 		"pluginfd:quartzites_k":		{"textures": "textures/blocks/quartzites_k"},
+		"pluginfd:quartzites_l":		{"textures": "textures/blocks/quartzites_l"},
 		
 		"pluginfd:shales_a": 	{"textures": "textures/blocks/shales_a"},
 		"pluginfd:shales_b": 	{"textures": "textures/blocks/shales_b"},
