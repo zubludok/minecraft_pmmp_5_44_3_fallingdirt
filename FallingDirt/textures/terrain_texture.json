@@ -32,11 +32,16 @@
 		"pluginfd:andesite_c":		{"textures": "textures/blocks/andesite_c"},
 		"pluginfd:andesite_d":		{"textures": "textures/blocks/andesite_d"},
 		
-		"pluginfd:basalt_a":		{"textures": "textures/blocks/basalt_a"},
-		"pluginfd:basalt_b":		{"textures": "textures/blocks/basalt_b"},
-		"pluginfd:basalt_c":		{"textures": "textures/blocks/basalt_c"},
-		"pluginfd:basalt_d":		{"textures": "textures/blocks/basalt_d"},
-		"pluginfd:basalt_e":		{"textures": "textures/blocks/basalt_e"},
+		"pluginfd:basalt_a_t":		{"textures": "textures/blocks/basalt_a_t"},
+		"pluginfd:basalt_a_s":		{"textures": "textures/blocks/basalt_a_s"},
+		"pluginfd:basalt_b_t":		{"textures": "textures/blocks/basalt_b_t"},
+		"pluginfd:basalt_b_s":		{"textures": "textures/blocks/basalt_b_s"},
+		"pluginfd:basalt_c_t":		{"textures": "textures/blocks/basalt_c_t"},
+		"pluginfd:basalt_c_s":		{"textures": "textures/blocks/basalt_c_s"},
+		"pluginfd:basalt_d_t":		{"textures": "textures/blocks/basalt_d_t"},
+		"pluginfd:basalt_d_s":		{"textures": "textures/blocks/basalt_d_s"},
+		"pluginfd:basalt_e_t":		{"textures": "textures/blocks/basalt_e_t"},
+		"pluginfd:basalt_e_s":		{"textures": "textures/blocks/basalt_e_s"},
 		
 		"pluginfd:calcite_a": 	{"textures": "textures/blocks/calcite_a"},
 		"pluginfd:calcite_b": 	{"textures": "textures/blocks/calcite_b"},
@@ -160,7 +165,7 @@
 		"pluginfd:tree_oak_hollow":		{"textures": "textures/blocks/oak_hollow"},
 		"pluginfd:tree_oak_hollow_str":	{"textures": "textures/blocks/oak_hollow_str"},
 		
-		"pluginfd:puddle":	{"textures": "textures/blocks/puddle"},
+		"pluginfd:puddle":	{"textures": "textures/blocks/cauldron_water"},
 		
 		"pluginfd:fvoid":	{"textures": "textures/blocks/fvoid"}
 	
