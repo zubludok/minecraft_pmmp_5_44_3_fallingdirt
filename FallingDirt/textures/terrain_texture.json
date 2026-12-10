@@ -165,9 +165,13 @@
 		"pluginfd:tree_oak_hollow":		{"textures": "textures/blocks/oak_hollow"},
 		"pluginfd:tree_oak_hollow_str":	{"textures": "textures/blocks/oak_hollow_str"},
 		
-		"pluginfd:puddle":	{"textures": "textures/blocks/cauldron_water"},
+		"pluginfd:puddle":			{"textures": "textures/blocks/water_still_grey"},
 		
-		"pluginfd:fvoid":	{"textures": "textures/blocks/fvoid"}
+		"pluginfd:petroleum":		{"textures": "textures/blocks/petroleum_still"},
+		"pluginfd:oil":				{"textures": "textures/blocks/oil_still"},
+		"pluginfd:gas":				{"textures": "textures/blocks/gas_still"},
+		
+		"pluginfd:fvoid":		{"textures": "textures/blocks/fvoid"}
 	
 	}
 }
