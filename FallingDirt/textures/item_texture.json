@@ -1,0 +1,8 @@
+{
+    "texture_name": "atlas.items",
+    "resource_pack_name": "FallingDirt",
+    "texture_data": {
+        "social_button": 					{"textures": ["textures/items/button_social"]},
+        "pluginfd:voxel_grass_cubev": 		{"textures": ["textures/blocks/grass_carried"]}
+    }
+}
