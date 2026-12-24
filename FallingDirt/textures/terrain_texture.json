@@ -163,8 +163,8 @@
 		"pluginfd:coal_l":			{"textures": "textures/blocks/coal_l"},
 		"pluginfd:coal_g":			{"textures": "textures/blocks/coal_g"},
 		
-		"pluginfd:tourbe_a_t":		{"textures": "textures/blocks/coal_g"},
-		"pluginfd:tourbe_a_s":		{"textures": "textures/blocks/coal_g"},
+		"pluginfd:tourbe_a_t":		{"textures": "textures/blocks/tourbe_a_t"},
+		"pluginfd:tourbe_a_s":		{"textures": "textures/blocks/tourbe_a_s"},
 		
 		"pluginfd:tree_oak":			{"textures": "textures/blocks/oak_log"},
 		"pluginfd:tree_oak_str":		{"textures": "textures/blocks/oak_log_str"},
