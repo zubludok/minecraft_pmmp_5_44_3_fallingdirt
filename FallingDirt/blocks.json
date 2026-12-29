@@ -28,6 +28,8 @@
 	"pluginfd:vox_clay_h_layh": 		{"sound": "clay"},
 	"pluginfd:clay_i": 					{"sound": "clay"},
 	"pluginfd:vox_clay_i_layh": 		{"sound": "clay"},
+	"pluginfd:peat_a": 					{"sound": "clay"},
+	"pluginfd:peat_d": 					{"sound": "clay"},
 	"pluginfd:limestone_a": 			{"sound": "clay"},
 	"pluginfd:limestone_b": 			{"sound": "clay"},
 	"pluginfd:limestone_c": 			{"sound": "clay"},
