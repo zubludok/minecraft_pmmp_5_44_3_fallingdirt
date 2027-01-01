@@ -22,6 +22,11 @@
 		
 		"pluginfd:gravel": 			{"textures": "textures/blocks/gravel"},
 		
+		"pluginfd:pebble_a": 		{"textures": "textures/blocks/pebble_a"},
+		"pluginfd:pebble_b": 		{"textures": "textures/blocks/pebble_b"},
+		"pluginfd:pebble_c": 		{"textures": "textures/blocks/pebble_c"},
+		"pluginfd:pebble_d": 		{"textures": "textures/blocks/pebble_d"},
+		
 		"pluginfd:sandstone_a":		{"textures": "textures/blocks/sandstone_a"},
 		"pluginfd:sandstone_b":		{"textures": "textures/blocks/sandstone_b"},
 		"pluginfd:sandstone_c":		{"textures": "textures/blocks/sandstone_c"},
